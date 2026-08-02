@@ -1,0 +1,12 @@
+langchain
+langgraph
+langchain-community
+langchain-core
+langchain-openai
+langchain-google-genai
+langchain-ollama
+langchain-huggingface
+faiss-cpu
+streamlit
+python-dotenv
+simpleeval

@@ -1,0 +1,4 @@
+__pycache__
+.env
+venv-cap3**/**
+venv**/**
